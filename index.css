@@ -1,0 +1,9 @@
+img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+h1 {
+  text-align: center;
+  color: rgb(152, 252, 152);
+}
